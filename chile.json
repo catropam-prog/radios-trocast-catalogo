@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "stations": [
     {
       "id": "c73f6fd5-1f1b-47db-a20d-eda9af36e4b9",
@@ -64,11 +64,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=360+Radio+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -86,32 +82,13 @@
       "enabled": true
     },
     {
-      "id": "88d67130-b2f8-40d4-b5bb-fa975e4e4aab",
-      "name": "70s 80s 90s Music",
-      "stream_url": "https://live.streamthe.world/70s80s90s",
-      "logo_url": "https://ui-avatars.com/api/?name=70s+80s+90s+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "df97b67b-ed73-42ad-9955-c14d06900bc0",
       "name": "ABC Radio 101.7",
       "stream_url": "https://streaming.viphosting.cl/8098/stream",
       "logo_url": "https://ui-avatars.com/api/?name=ABC+Radio+101.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -124,19 +101,6 @@
       "genre": "otros",
       "tags": [
         "folclore"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "5b1387f3-2991-4d8e-9518-981c210fbbe4",
-      "name": "Activa",
-      "stream_url": "http://26453.live.streamtheworld.com:3690/ACTIVA_SC",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "pop"
       ],
       "codec": "MP3",
       "enabled": true
@@ -190,11 +154,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.tvstream.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -264,11 +224,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Amigos+con+Cover&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -303,11 +259,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Amor+Tropikal+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -318,11 +270,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Anime+Para+Ti+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -333,11 +281,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Antonella+Radio+Victoria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -348,11 +292,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Apocalipsis+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -363,11 +303,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Asunci%C3%B3n+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -381,17 +317,6 @@
       "tags": [
         "musica latina"
       ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "f1364ce0-1f50-4779-8d61-7b5a90f95aa6",
-      "name": "Beat FM 98.7 Valle de Aconcagua",
-      "stream_url": "http://sonando.us.digitalproserver.com/beatfm_aac",
-      "logo_url": "https://proxy.zeno.fm/content/stations/bac48acd-320d-48ba-9093-1107db26d307/image/?u=1713873237000",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -422,7 +347,7 @@
     {
       "id": "2bb3e267-a04d-43ff-9b7e-a5b79fa5739a",
       "name": "BeethovenFM",
-      "stream_url": "http://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
+      "stream_url": "https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -448,12 +373,11 @@
     {
       "id": "958500b0-173d-4ee2-847c-ef4f7dd28680",
       "name": "Bio Bio Valparaíso",
-      "stream_url": "http://unlimited11-cl.dps.live/biobiovalparaiso/aac/icecast.audio",
+      "stream_url": "https://unlimited11-cl.dps.live/biobiovalparaiso/aac/icecast.audio",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "chile",
         "news",
         "noticias"
       ],
@@ -562,7 +486,6 @@
       "country": "CL",
       "genre": "pop",
       "tags": [
-        "music",
         "news",
         "opinion",
         "pop",
@@ -579,7 +502,6 @@
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "music",
         "news",
         "opinion",
         "talk"
@@ -649,17 +571,6 @@
       "enabled": true
     },
     {
-      "id": "962daa8c-0601-11e8-ae97-52543be04c81",
-      "name": "Carnaval Aconcagua",
-      "stream_url": "http://sonando.us.digitalproserver.com/carnaval_aconcagua.aac",
-      "logo_url": "https://www.radiocarnaval.cl/wp-content/uploads/2019/10/favicon-webcarnaval.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "97d5e47a-fede-43fc-8324-13ce04b2e9e1",
       "name": "CARNAVAL ANTOFAGASTA",
       "stream_url": "https://sonando-us.digitalproserver.com/carnaval_antofagasta.aac",
@@ -671,56 +582,10 @@
       "enabled": true
     },
     {
-      "id": "d7f56349-3868-11e8-bb9b-52543be04c81",
-      "name": "Carnaval Punta Arenas",
-      "stream_url": "http://sonando.us.digitalproserver.com/carnaval_puntaarenas.aac",
-      "logo_url": "https://www.radiocarnaval.cl/wp-content/uploads/2019/10/favicon-webcarnaval.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "962dac19-0601-11e8-ae97-52543be04c81",
-      "name": "Carnaval Quillota",
-      "stream_url": "http://sonando.us.digitalproserver.com/carnaval_quillota.aac",
-      "logo_url": "https://www.radiocarnaval.cl/wp-content/uploads/2019/10/favicon-webcarnaval.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "cumbia"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "962daf50-0601-11e8-ae97-52543be04c81",
-      "name": "Carnaval San Antonio",
-      "stream_url": "http://sonando.us.digitalproserver.com/carnaval_sanantonio.aac",
-      "logo_url": "https://www.radiocarnaval.cl/wp-content/uploads/2019/10/favicon-webcarnaval.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "834c8c21-342f-490a-966b-3a15c1f0e0db",
       "name": "CARNAVAL VINA DEL MAR",
       "stream_url": "https://sonando-us.digitalproserver.com/carnaval_vinadelmar.aac",
-      "logo_url": "http://envivo.radiocarnaval.cl/vinadelmar/img/img-log-reproductor.png?81549",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "962db02b-0601-11e8-ae97-52543be04c81",
-      "name": "Carnaval Viña del Mar",
-      "stream_url": "http://sonando.us.digitalproserver.com/carnaval_vinadelmar.aac",
-      "logo_url": "",
+      "logo_url": "https://envivo.radiocarnaval.cl/vinadelmar/img/img-log-reproductor.png?81549",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -734,11 +599,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Centro+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -760,11 +621,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic-cl.arkeo.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -775,11 +632,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Chile+Discotheque&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -790,11 +643,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -812,25 +661,14 @@
       "enabled": true
     },
     {
-      "id": "760eca49-938f-4cee-b8bb-410c47560952",
-      "name": "City Radio POP",
-      "stream_url": "http://cityradio.ddns.net:8000/citypop",
-      "logo_url": "http://www.cityradiochile.com/index_htm_files/3.jpg",
+      "id": "514da79d-0622-4d72-b5e1-041d870f4d6e",
+      "name": "Cinecón Radio",
+      "stream_url": "https://audio5.tustreaming.cl/7540/stream",
+      "logo_url": "https://ui-avatars.com/api/?name=Cinec%C3%B3n+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
       "tags": [],
-      "codec": "OGG",
-      "enabled": true
-    },
-    {
-      "id": "6ab92caa-6c94-4918-b45c-cd294321d1df",
-      "name": "CITYRADIO - CHILE",
-      "stream_url": "http://cityradio.ddns.net:8000/cityradio48flac",
-      "logo_url": "http://www.cityradiochile.com/index_htm_files/3.jpg",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "OGG",
+      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -840,31 +678,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fapp.sonicpanelradio.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "32ccce02-298d-4d1e-9ed7-e944d9d64358",
-      "name": "CLG Radio 93.5 FM",
-      "stream_url": "https://sonic.portalfoxmix.club/8012/streamstream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "70s",
-      "tags": [
-        "2000s",
-        "70s",
-        "80s",
-        "90s",
-        "adult contemporary",
-        "classic hits",
-        "entretenimiento",
-        "oldies"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -908,10 +722,10 @@
       "enabled": true
     },
     {
-      "id": "ce95f645-3782-4e09-bf6d-e229ef1cb7f2",
-      "name": "COBrOx.RADiO.fm",
-      "stream_url": "http://65.108.105.26:8672/cobroxradio",
-      "logo_url": "",
+      "id": "caa1fa59-2c82-4b88-a691-ecb3d0b93c8b",
+      "name": "Conce Radio",
+      "stream_url": "https://stream.zeno.fm/zy5b0ryp97zuv",
+      "logo_url": "https://ui-avatars.com/api/?name=Conce+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -919,30 +733,14 @@
       "enabled": true
     },
     {
-      "id": "caa1fa59-2c82-4b88-a691-ecb3d0b93c8b",
-      "name": "Conce Radio",
-      "stream_url": "https://stream.zeno.fm/zy5b0ryp97zuv",
-      "logo_url": "https://ui-avatars.com/api/?name=Conce+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "960c09af-0601-11e8-ae97-52543be04c81",
       "name": "Concierto",
-      "stream_url": "http://27363.live.streamtheworld.com/CONCIERTO_SC",
+      "stream_url": "https://27363.live.streamtheworld.com/CONCIERTO_SC",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
       "tags": [
         "contemporary",
-        "music",
         "talk"
       ],
       "codec": "MP3",
@@ -952,7 +750,7 @@
       "id": "38ecef0c-048c-4128-b8cf-2b0c63850e12",
       "name": "Conexion Radio",
       "stream_url": "https://tunein.radiomaniacos.cl/conexionradio",
-      "logo_url": "http://conexionradio.cl/favicon.ico",
+      "logo_url": "https://conexionradio.cl/favicon.ico",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -994,21 +792,6 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "962db103-0601-11e8-ae97-52543be04c81",
-      "name": "Contemporánea",
-      "stream_url": "http://sonando.us.digitalproserver.com/contemporanea_aconcagua.aac",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
       "codec": "MP3",
       "enabled": true
@@ -1029,7 +812,7 @@
     {
       "id": "96c533d3-aa63-4de7-bef1-aa3d2b82468b",
       "name": "Corazón",
-      "stream_url": "http://27343.live.streamtheworld.com/CORAZON_SC",
+      "stream_url": "https://27343.live.streamtheworld.com/CORAZON_SC",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -1044,11 +827,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1066,43 +845,13 @@
       "enabled": true
     },
     {
-      "id": "64de23df-c93f-4bc2-b2e4-cb9a4282f19e",
-      "name": "CQX PMONTT",
-      "stream_url": "http://5.9.65.9:8083/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "misc"
-      ],
-      "codec": "AAC",
-      "enabled": true
-    },
-    {
-      "id": "b4893190-c993-47ce-894a-1579d60683ee",
-      "name": "CQX-OSORNO",
-      "stream_url": "http://5.9.65.9:8065/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "misc"
-      ],
-      "codec": "AAC",
-      "enabled": true
-    },
-    {
       "id": "898c29af-bcda-4a9e-b0da-87ab00f39992",
       "name": "Cristo Restaura",
       "stream_url": "https://sonic.mallocohosting.cl/8056/stream",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1113,11 +862,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Cronoscopio+Musical&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1163,11 +908,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Decadas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1189,11 +930,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic-cl.arkeo.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -1207,7 +944,6 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
         "pop"
       ],
       "codec": "MP3",
@@ -1223,7 +959,6 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
         "pop"
       ],
       "codec": "MP3",
@@ -1239,7 +974,6 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
         "pop"
       ],
       "codec": "MP3",
@@ -1255,7 +989,6 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
         "pop"
       ],
       "codec": "MP3",
@@ -1271,7 +1004,6 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
         "pop"
       ],
       "codec": "MP3",
@@ -1287,7 +1019,21 @@
       "tags": [
         "entretenimiento",
         "hits",
-        "music",
+        "pop"
+      ],
+      "codec": "MP3",
+      "enabled": true
+    },
+    {
+      "id": "554d9077-4808-4ff8-8fd2-dc4546b84863",
+      "name": "Digital 99.1 FM - PUNTA ARENAS",
+      "stream_url": "https://radio.digitalfm.cl:8000/ptaarenas",
+      "logo_url": "",
+      "country": "CL",
+      "genre": "pop",
+      "tags": [
+        "entretenimiento",
+        "hits",
         "pop"
       ],
       "codec": "MP3",
@@ -1313,18 +1059,14 @@
       "logo_url": "https://ui-avatars.com/api/?name=Dinamica+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "ec855d4a-dd31-4dd5-820e-9bd3a27ee232",
       "name": "Dinamix fm",
-      "stream_url": "http://s1.jcbroadcast.org:8000/stream",
+      "stream_url": "https://s1.jcbroadcast.org:8000/stream",
       "logo_url": "https://s1.jcbroadcast.org/static/icons/production/120.png",
       "country": "CL",
       "genre": "otros",
@@ -1339,11 +1081,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1416,11 +1154,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Domina+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1446,11 +1180,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Dynamoradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1460,9 +1190,9 @@
       "stream_url": "https://stream-283.surfernetwork.com/hxv1ceue74zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoeHYxY2V1ZTc0enV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im90MlBvNDF5VFFTVTBXbHA1WUpLUkEiLCJpYXQiOjE3OTYyMDE1MTUsImV4cCI6MTc5NjIwMTU3NX0.JVvYPx517Qz4vimXsKdLK3awQJcuT6rsTXPExa8LVYw",
       "logo_url": "",
       "country": "CL",
-      "genre": "otros",
+      "genre": "90s",
       "tags": [
-        "90's"
+        "90s"
       ],
       "codec": "MP3",
       "enabled": true
@@ -1492,11 +1222,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Eclipse+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -1516,7 +1242,7 @@
     {
       "id": "636d7d9f-5aa9-4145-9a3a-0852c5cc49fb",
       "name": "En La Noticia Radio 101.1 FM",
-      "stream_url": "http://streaming.chiloestreaming.com:9920/;",
+      "stream_url": "https://streaming.chiloestreaming.com:9920/;",
       "logo_url": "https://enlanoticia.cl/wp-content/uploads/2024/03/logo-peq.png",
       "country": "CL",
       "genre": "otros",
@@ -1538,11 +1264,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=EnerGeek+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1553,11 +1275,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Enigma+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1568,12 +1286,23 @@
       "logo_url": "https://ui-avatars.com/api/?name=Enigma+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
+      "enabled": true
+    },
+    {
+      "id": "2ea8bb00-4e77-4a06-8b7a-f32be9f40370",
+      "name": "ENLINEARADIO 102.7 FM",
+      "stream_url": "https://sonicpanel.chileservidores.cl/8050/stream",
+      "logo_url": "https://www.enlinearadio.com/favicon.png",
+      "country": "CL",
+      "genre": "pop",
+      "tags": [
+        "latin",
+        "pop",
+        "top 40"
+      ],
+      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -1583,11 +1312,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic1.transmissaodigital.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1598,11 +1323,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Escuela+De+Locutores+de+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -1675,7 +1396,7 @@
     {
       "id": "4fcfaa13-ee21-46f6-a367-4b58a99df508",
       "name": "Femenina FM",
-      "stream_url": "http://archi-us.digitalproserver.com/femenina.aac",
+      "stream_url": "https://archi-us.digitalproserver.com/femenina.aac",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -1709,31 +1430,13 @@
       "enabled": true
     },
     {
-      "id": "9b246252-1fa0-4fc9-b5f2-fb120587ad51",
-      "name": "FM Dos",
-      "stream_url": "http://27403.live.streamtheworld.com:3690/FMDOSAAC_SC",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "pop",
-        "romantica"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
       "id": "43fb5b44-38ca-4956-95bf-bdc4b993fa81",
       "name": "Fm Fusion",
       "stream_url": "https://sonic.portalfoxmix.club/8100/stream",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1744,11 +1447,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=FM+Gente&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1759,11 +1458,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudio.bitsur.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1774,11 +1469,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -1800,16 +1491,14 @@
       "logo_url": "https://www.fmokey.cl/favicon.ico",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "música"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
     {
       "id": "c713c0bf-839a-45b2-87a7-4e4c751c8f8e",
       "name": "FM Okey Valparaiso",
-      "stream_url": "http://streaming.fmokey.cl/FmOkValpo.mp3",
+      "stream_url": "https://streaming.fmokey.cl/FmOkValpo.mp3",
       "logo_url": "https://www.fmokey.cl/favicon.ico",
       "country": "CL",
       "genre": "90s",
@@ -1830,7 +1519,6 @@
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "música",
         "noticias",
         "vallenar",
         "webeo"
@@ -1884,11 +1572,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=FM+Stylo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1899,11 +1583,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=FM+Suite&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1925,11 +1605,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=FM3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1940,11 +1616,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Fm97Plus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -1962,7 +1634,7 @@
     {
       "id": "568b4bac-ab1f-4620-8143-679aa6336f03",
       "name": "Frecuencia Rock 95.3",
-      "stream_url": "http://audio.streaminghd.cl:9206/stream",
+      "stream_url": "https://audio.streaminghd.cl:9206/stream",
       "logo_url": "",
       "country": "CL",
       "genre": "rock",
@@ -1986,17 +1658,24 @@
       "enabled": true
     },
     {
+      "id": "0d4011f6-3de2-4345-972e-e77cabbb1bdf",
+      "name": "Futuro",
+      "stream_url": "https://26683.live.streamtheworld.com/FUTUROAAC_SC",
+      "logo_url": "",
+      "country": "CL",
+      "genre": "otros",
+      "tags": [],
+      "codec": "AAC+",
+      "enabled": true
+    },
+    {
       "id": "c5839efe-fef9-4391-b99b-e6441b8c6c27",
       "name": "Gato Alquinta FM",
       "stream_url": "https://cast1.my-control-panel.com/proxy/alquinta/stream",
       "logo_url": "https://ui-avatars.com/api/?name=Gato+Alquinta+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2021,11 +1700,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Gentes+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -2047,11 +1722,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Goodstock+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2063,7 +1734,6 @@
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "chile",
         "constitucion",
         "dance",
         "hits",
@@ -2083,11 +1753,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=G%C3%A9nesis+by+Foromedios+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2118,11 +1784,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=HE+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2133,11 +1795,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2148,11 +1806,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudio.bitsur.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -2174,11 +1828,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=ICTUE+Codegua&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -2213,11 +1863,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Finsidefm.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -2254,11 +1900,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Finsidefm.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -2269,11 +1911,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Kathalina+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2295,11 +1933,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=KissFM.cl&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2317,12 +1951,11 @@
     {
       "id": "a5cf72a1-de5e-420f-8b0d-8aab57a58927",
       "name": "La Discusión",
-      "stream_url": "http://archi-us.digitalproserver.com/la-discusion-fm.aac",
+      "stream_url": "https://archi-us.digitalproserver.com/la-discusion-fm.aac",
       "logo_url": "https://www.ladiscusion.cl/wp-content/uploads/2021/03/ldcl.jpg",
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "music",
         "news"
       ],
       "codec": "MP3",
@@ -2349,17 +1982,6 @@
       "tags": [
         "r&b/urban"
       ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "db5e728f-d3b8-4107-9223-5738d726be2a",
-      "name": "La Karibeña Chile",
-      "stream_url": "http://5.9.65.9:8028/sanvicente",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2395,7 +2017,7 @@
     {
       "id": "2edbf9c3-9cc2-458d-b834-2b1c1416adb4",
       "name": "La Mexicana 95.3 San Vicente",
-      "stream_url": "http://audio0.tustreaming.cl:7160/aire",
+      "stream_url": "https://audio0.tustreaming.cl:7160/aire",
       "logo_url": "https://radiolamexicana.cl/favicon.ico",
       "country": "CL",
       "genre": "otros",
@@ -2445,11 +2067,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=La+radio+de+Penco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -2485,11 +2103,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=La+Ventana+de+los+Recuerdos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2529,7 +2143,7 @@
     {
       "id": "9741c355-d6c6-4d3f-b3e6-38467a7a7e12",
       "name": "LaRetro",
-      "stream_url": "http://s2.radio.co/s9ecef4f68/listen",
+      "stream_url": "https://s2.radio.co/s9ecef4f68/listen",
       "logo_url": "",
       "country": "CL",
       "genre": "rock",
@@ -2548,8 +2162,7 @@
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "familia",
-        "música"
+        "familia"
       ],
       "codec": "MP3",
       "enabled": true
@@ -2570,35 +2183,6 @@
       "enabled": true
     },
     {
-      "id": "1773b8cd-b954-4082-aa05-4e68420c90b8",
-      "name": "Llacolén",
-      "stream_url": "http://sonando.us.digitalproserver.com/radiollacolen.aac",
-      "logo_url": "http://www.radiollacolen.com/favicon.ico",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "pop",
-        "rock"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "9632c4ae-0601-11e8-ae97-52543be04c81",
-      "name": "Los 40 Principales Chile",
-      "stream_url": "http://27343.live.streamtheworld.com:3690/LOS40_CHILE_SC",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "hits",
-        "latin pop",
-        "top 40"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "95adc04f-2a0d-4ae4-b3ce-572c8ace6513",
       "name": "LOS40 Chile",
       "stream_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac",
@@ -2607,17 +2191,13 @@
       "genre": "pop",
       "tags": [
         "américa",
-        "chile",
         "entretenimiento",
         "español",
         "estación",
-        "fm",
         "juvenil",
         "latin pop",
         "los40",
         "moi merino",
-        "music",
-        "música",
         "música en español e inglés",
         "música pop",
         "pop",
@@ -2625,7 +2205,6 @@
         "pop music",
         "pop rock",
         "prisa radio",
-        "radio",
         "santiago",
         "suramérica"
       ],
@@ -2639,11 +2218,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2654,11 +2229,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Magia+y+Poes%C3%ADa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2680,11 +2251,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -2713,20 +2280,6 @@
       "enabled": true
     },
     {
-      "id": "9618fda2-0601-11e8-ae97-52543be04c81",
-      "name": "María",
-      "stream_url": "http://dreamsiteradiocp4.com:8024/",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "catholic",
-        "christian"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
       "id": "308ba9d1-2127-4bb9-8548-097541d4ddb0",
       "name": "Mas Longaví FM",
       "stream_url": "https://radio.mediadev.cl/radio/8030/fmmas",
@@ -2744,11 +2297,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.hostradios.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2781,11 +2330,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Master+of+Rock+In+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2796,11 +2341,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Maulina+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -2811,11 +2352,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=MCCI+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2837,11 +2374,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fpolarhost.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2861,17 +2394,6 @@
       "name": "Mi Radio",
       "stream_url": "https://audio2.tustreaming.cl/9020/stream",
       "logo_url": "https://www.miradiols.cl/wp-content/uploads/2019/10/Mi_Radio_Ls_Logo_2019.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "e2236136-1368-43a7-ac3b-412b648bfee0",
-      "name": "Mi Radio La Serena - Coquimbo",
-      "stream_url": "http://s6.jcwebnew.com:9020/stream",
-      "logo_url": "",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -2902,11 +2424,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Modoradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2939,11 +2457,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Musica+El+Show+De+Siniestro+Mu+Y+Las+Vac&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -2954,27 +2468,8 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftunein.radiomaniacos.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
-      "enabled": true
-    },
-    {
-      "id": "4b9eb877-25be-45dc-85cf-d3ae9c85c791",
-      "name": "Musicoop",
-      "stream_url": "https://sonic.portalfoxmix.club/8486/stream",
-      "logo_url": "https://4.bp.blogspot.com/-fbiHouUdQ6I/YMylILVZI8I/AAAAAAAAICA/tP70eZSFmkUAWVkjpKsDlDTYTEA9idcAgCK4BGAYYCw/w800/logo1nuevo.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "chile",
-        "classical music",
-        "regional radio"
-      ],
-      "codec": "MP3",
       "enabled": true
     },
     {
@@ -3006,11 +2501,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.nnw.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -3021,11 +2512,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Naci%C3%B3n+S%C3%B3nica+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3036,11 +2523,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=NAVIDAD+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3088,11 +2571,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver01.heplayer.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3114,11 +2593,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Omega+La+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3180,26 +2655,12 @@
     {
       "id": "0e080eb3-2672-4093-a88d-cd4c2bab24d2",
       "name": "penquistartv.cl",
-      "stream_url": "http://radio.streemlion.com:1050/",
+      "stream_url": "https://radio.streemlion.com:1050/",
       "logo_url": "",
       "country": "CL",
       "genre": "rock",
       "tags": [
         "rock"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "4838a15e-b729-4dec-9b63-0f49529d3d29",
-      "name": "Pirinola",
-      "stream_url": "http://curiosity.shoutca.st:6451/autodj",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "kids",
-        "musica infantil"
       ],
       "codec": "MP3",
       "enabled": true
@@ -3211,11 +2672,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Planeta+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -3245,11 +2702,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Pop+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -3260,11 +2713,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Por+donde+pasa+la+Micro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3302,6 +2751,20 @@
         "david hormachea",
         "hogar",
         "principios"
+      ],
+      "codec": "MP3",
+      "enabled": true
+    },
+    {
+      "id": "960c10e1-0601-11e8-ae97-52543be04c81",
+      "name": "Pudahuel",
+      "stream_url": "https://26673.live.streamtheworld.com/PUDAHUEL_SC",
+      "logo_url": "",
+      "country": "CL",
+      "genre": "otros",
+      "tags": [
+        "contemporary",
+        "talk"
       ],
       "codec": "MP3",
       "enabled": true
@@ -3421,7 +2884,7 @@
     {
       "id": "7d82d29b-a8b0-4dca-b547-738c733c51bf",
       "name": "RADIO 24/7",
-      "stream_url": "http://broadcast.radio247.net/listen/live/radio.mp3",
+      "stream_url": "https://broadcast.radio247.net/listen/live/radio.mp3",
       "logo_url": "https://www.radio247.net/images/icon.png?crc=4113053419",
       "country": "CL",
       "genre": "otros",
@@ -3441,41 +2904,20 @@
       "enabled": true
     },
     {
-      "id": "ce48cc03-ba57-47a8-8779-4ab192fbd05a",
-      "name": "RADIO ACACIO",
-      "stream_url": "http://sonic.portalfoxmix.cl:9986/;",
-      "logo_url": "https://radioacaciodechile.cl/radio/wp-content/uploads/2019/08/cropped-RADIOACACIO.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "cultural",
-        "culture",
-        "folclor",
-        "music",
-        "nacional"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "9318782b-74be-4a57-9d9d-97370b4539a8",
       "name": "Radio Acogida Los Muermos",
       "stream_url": "https://streaming.chiloestreaming.com/8014/stream",
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Acogida+Los+Muermos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "7e005244-06bb-42a4-9f9a-164f35e34ca3",
       "name": "RADIO ACTIVA 92.5 cl",
-      "stream_url": "http://stream.zeno.fm/pvs6hqz3crtvv",
+      "stream_url": "https://stream.zeno.fm/pvs6hqz3crtvv",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -3509,30 +2951,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Agustina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "68f2b862-0bd5-40ff-8d8c-034fb014a832",
-      "name": "Radio Alas de Águilas 107.5 FM",
-      "stream_url": "http://stream.alasdeaguilas.cl:9332/;",
-      "logo_url": "https://alasdeaguilas.cl/wp-content/uploads/2020/03/cropped-aguila-1.jpg",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "bible",
-        "cristiana",
-        "evangelio",
-        "familia",
-        "family",
-        "gospel",
-        "religious"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3554,11 +2973,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+AldeaPlus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -3569,24 +2984,19 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Alegr%C3%ADa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "45c93111-414c-4f98-9d71-09be3687c66a",
       "name": "Radio Alegría del Transporte 90.7 FM",
-      "stream_url": "http://streaming01.xhost.cl/8048/;",
-      "logo_url": "http://radioalegriadeltransporte.com/logo1.png",
+      "stream_url": "https://streaming01.xhost.cl/8048/;",
+      "logo_url": "https://radioalegriadeltransporte.com/logo1.png",
       "country": "CL",
       "genre": "otros",
       "tags": [
         "local radio",
-        "musica",
         "musica latina",
         "varios"
       ],
@@ -3600,11 +3010,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftunein.radiomaniacos.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3615,26 +3021,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Amanda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "becbfd00-7c91-44ee-b822-ffc5dbdfe897",
-      "name": "Radio Amapola",
-      "stream_url": "http://streaming.chiloestreaming.com:9644/stream",
-      "logo_url": "https://ui-avatars.com/api/?name=Radio+Amapola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3645,11 +3032,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+America+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3660,18 +3043,14 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "a9682ca6-f921-4453-8f43-f98398a14ed4",
       "name": "Radio Amiga de Talca",
-      "stream_url": "http://archi-us.digitalproserver.com/amiga.aac",
+      "stream_url": "https://archi-us.digitalproserver.com/amiga.aac",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -3701,7 +3080,6 @@
         "deportes",
         "entretenimiento",
         "local radio",
-        "music",
         "various"
       ],
       "codec": "MP3",
@@ -3714,11 +3092,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3729,11 +3103,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3760,11 +3130,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3786,11 +3152,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Apocalipsis+97.3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -3812,11 +3174,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver01.heplayer.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3829,20 +3187,6 @@
       "genre": "otros",
       "tags": [],
       "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "4c7c01b9-272c-11ea-aa0c-52543be04c81",
-      "name": "Radio Armonía Oficina",
-      "stream_url": "http://encoder.armoniaoficina.cl:3032/1.mp3",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "armonia",
-        "evangelical christian"
-      ],
-      "codec": "MP3",
       "enabled": true
     },
     {
@@ -3863,11 +3207,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3878,11 +3218,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Aukan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -3903,10 +3239,10 @@
       "stream_url": "https://archi-us.digitalproserver.com/austral.aac",
       "logo_url": "https://www.radioaustralvaldivia.cl/storage/2024/08/cropped-N300-1.png",
       "country": "CL",
-      "genre": "rock",
+      "genre": "80s",
       "tags": [
-        "80's",
-        "90's",
+        "80s",
+        "90s",
         "news",
         "rock"
       ],
@@ -3920,18 +3256,14 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Ayer&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "8274d3e8-0118-41f5-a89a-0d4c2d6e900f",
       "name": "Radio Azul",
-      "stream_url": "http://streaming.fmokey.cl/razul.mp3",
+      "stream_url": "https://streaming.fmokey.cl/razul.mp3",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -3957,11 +3289,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsrv6.sonicpanel.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -3972,11 +3300,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Barquito+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -3987,11 +3311,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Barroso+Coyhaique&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -4026,11 +3346,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Bendici%C3%B3n+Carelmapu&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4054,11 +3370,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Berlin+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4102,7 +3414,7 @@
     {
       "id": "a5c27bf7-48ee-46c4-b5e1-27bed5212896",
       "name": "Radio BioBio Valparaiso",
-      "stream_url": "http://unlimited3-cl.dps.live/biobiovalparaiso/mp3/icecast.audio",
+      "stream_url": "https://unlimited3-cl.dps.live/biobiovalparaiso/mp3/icecast.audio",
       "logo_url": "https://vivo.biobiochile.cl/player/includes/img/logo.png",
       "country": "CL",
       "genre": "otros",
@@ -4117,11 +3429,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Black+Tower+CL&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4145,11 +3453,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Bomberos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4160,11 +3464,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Bravissima&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4188,11 +3488,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Brisas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4241,11 +3537,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Caracola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4258,17 +3550,6 @@
       "genre": "otros",
       "tags": [],
       "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "4304e512-42ea-484e-9189-c1bf08943299",
-      "name": "Radio Caribe FM 95.5",
-      "stream_url": "http://149.56.241.149:8118/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -4309,7 +3590,7 @@
     {
       "id": "981cedf8-5c25-4f93-b231-e97f4bf904b6",
       "name": "RADIO CAROLINA cl",
-      "stream_url": "http://stream.zeno.fm/sri2de2qdlivv",
+      "stream_url": "https://stream.zeno.fm/sri2de2qdlivv",
       "logo_url": "https://i.postimg.cc/XN8kDbwZ/Mood-Espejito-Espejito.jpg",
       "country": "CL",
       "genre": "otros",
@@ -4347,7 +3628,7 @@
     {
       "id": "fa4d31f6-9490-4fd3-abf6-92db4bfadb1b",
       "name": "Radio Central Clasista de Trabajadores",
-      "stream_url": "http://stream.zeno.fm/m5fw6rwx2tzuv",
+      "stream_url": "https://stream.zeno.fm/m5fw6rwx2tzuv",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -4367,7 +3648,6 @@
       "country": "CL",
       "genre": "otros",
       "tags": [
-        "chile",
         "cristianismo",
         "evangelio"
       ],
@@ -4381,11 +3661,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Chilena+del+Maule&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4396,11 +3672,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Chocolate+fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4411,11 +3683,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4426,11 +3694,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Clarisima+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4465,45 +3729,6 @@
       "name": "Radio Club 80 Eurobeat",
       "stream_url": "https://stream.radioclub80.cl:8032/stream.euro80flac",
       "logo_url": "https://streaminghires.cl/foto.jpg",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "OGG",
-      "enabled": true
-    },
-    {
-      "id": "7fe09d61-8883-4335-93e2-aac14fda5808",
-      "name": "Radio Club 80 Trance FLAC",
-      "stream_url": "https://stream.radioclub80.cl:8052/trance80.flac",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "trance"
-      ],
-      "codec": "OGG",
-      "enabled": true
-    },
-    {
-      "id": "ae580f2b-eb3f-4520-bcaf-6cb44510239f",
-      "name": "Radio Club 80 – Señal Balada",
-      "stream_url": "https://stream.radioclub80.cl:8042/baladas80.acc",
-      "logo_url": "https://radioclub80.cl/logo.php?file=e6ae7c2480f253f0c6187e6669aa70d1.jpg",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "ballads",
-        "oldies",
-        "pop"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "78977548-37ba-4f53-9042-b03eb4558e02",
-      "name": "Radio Club 80: Euro Hits",
-      "stream_url": "http://stream.radioclub80.cl:8030/stream.euro80flac",
-      "logo_url": "https://cdn.sanity.io/images/orhkaa59/production/f405bba66bb12f0cae678fcbce8ea97212db8bb2-540x540.jpg?w=128&q=75",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -4560,11 +3785,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Coir%C3%B3n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4588,7 +3809,6 @@
       "genre": "otros",
       "tags": [
         "moringa",
-        "música",
         "noticias"
       ],
       "codec": "MP3",
@@ -4618,11 +3838,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.nnw.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4666,11 +3882,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4690,7 +3902,7 @@
     {
       "id": "8b42fdc1-a9bb-4b28-a576-01f89bdb7e34",
       "name": "Radio Contigo",
-      "stream_url": "http://streaming.comunicacioneschile.net:9318/stream",
+      "stream_url": "https://streaming.comunicacioneschile.net:9318/stream",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -4724,11 +3936,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Copihue&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4752,11 +3960,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Cosmonova+Rengo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4778,11 +3982,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Creacion+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -4793,11 +3993,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Creativa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4808,28 +4004,8 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Critalina+96.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
-      "enabled": true
-    },
-    {
-      "id": "62d60490-b5e4-4f1a-94fe-01e9b29d7445",
-      "name": "Radio Crucero",
-      "stream_url": "http://192.99.41.102:5423/stream/;",
-      "logo_url": "https://www.radiocrucero.cl/wp-content/uploads/cropped-favicon-3.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "70 80 hits",
-        "adult hits",
-        "radio online",
-        "the best of 80's"
-      ],
-      "codec": "MP3",
       "enabled": true
     },
     {
@@ -4861,11 +4037,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Cumbre+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -4876,24 +4048,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Cupido&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "dac77bf5-027f-4dae-853d-4d62b0800870",
-      "name": "Radio Definitiva",
-      "stream_url": "http://192.198.83.230:8772/;",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "80s",
-      "tags": [
-        "80s"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4904,11 +4059,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Dejando+Huellas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4930,18 +4081,14 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "5c07f22a-8151-4c6e-a523-21ca2df7d908",
       "name": "Radio Destino",
-      "stream_url": "http://radio.streemlion.com:3780/stream",
+      "stream_url": "https://radio.streemlion.com:3780/stream",
       "logo_url": "",
       "country": "CL",
       "genre": "80s",
@@ -4961,11 +4108,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Dimensi%C3%B3n+Se%C3%B1al+en+L%C3%ADnea&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -4978,7 +4121,6 @@
       "genre": "otros",
       "tags": [
         "entretenimiento",
-        "music",
         "música variada",
         "noticias",
         "radio hablada",
@@ -4994,11 +4136,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Diversa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5161,38 +4299,13 @@
       "enabled": true
     },
     {
-      "id": "f6aac32a-c146-45db-8823-19027537c34a",
-      "name": "RADIO EL LOA 101.1 FM",
-      "stream_url": "http://us9.maindigitalstream.com:7258/stream",
-      "logo_url": "http://radiofmelloa.cl/wp-content/uploads/2021/04/logo_radio_2021.png",
-      "country": "CL",
-      "genre": "70s",
-      "tags": [
-        "50s",
-        "60s",
-        "70s",
-        "80s",
-        "classic hits",
-        "entretenimiento",
-        "música en español e inglés",
-        "oldies",
-        "retro"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "db81b236-f9e5-4192-82da-220085fc493c",
       "name": "Radio El Mejillonino",
       "stream_url": "https://sonic.portalfoxmix.club/8026/stream",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5225,11 +4338,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Emilia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5240,11 +4349,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Emmanuel&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5255,11 +4360,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Emocion&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5281,11 +4382,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Energia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -5307,11 +4404,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+entre+Djs&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5322,11 +4415,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5337,33 +4426,14 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Equinoccio+Classic+Pop+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "f74c9fb5-b0aa-4f1f-930d-a1a0b4362720",
-      "name": "Radio Especial FM",
-      "stream_url": "https://sonic01.zglobalhost.com/8076/stream",
-      "logo_url": "https://ui-avatars.com/api/?name=Radio+Especial+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "bdd7e85e-33bc-4ab0-8e90-ce7cec5a80ab",
       "name": "Radio Estacion del Poder",
-      "stream_url": "http://stream.zeno.fm/t7cdutykw38uv",
+      "stream_url": "https://stream.zeno.fm/t7cdutykw38uv",
       "logo_url": "https://www.facebook.com/photo/?fbid=947383129737920&set=a.301089161033990",
       "country": "CL",
       "genre": "otros",
@@ -5378,11 +4448,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Estaci%C3%B3n+80&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5395,22 +4461,6 @@
       "genre": "otros",
       "tags": [
         "estallido social"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "18407df2-90f5-4148-950d-daf2fb63b387",
-      "name": "Radio Estrella del Norte",
-      "stream_url": "http://sonic.portalfoxmix.cl:8424/;",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "christian",
-        "freirina",
-        "noticias",
-        "vallenar"
       ],
       "codec": "MP3",
       "enabled": true
@@ -5490,11 +4540,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Favoritos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -5518,11 +4564,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Felinna&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -5591,7 +4633,6 @@
         "actualidad",
         "entretenimiento",
         "latin pop",
-        "musica",
         "música en español",
         "pop en español"
       ],
@@ -5605,11 +4646,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Fm+Kitsch&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5621,7 +4658,6 @@
       "country": "CL",
       "genre": "pop",
       "tags": [
-        "chile",
         "latino",
         "pop",
         "ragga",
@@ -5639,11 +4675,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+FM+Latina+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5654,26 +4686,18 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+FM+Online%2F+La+Mejor+Imagen+Para+Es&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
-      "id": "3c1cc9be-9505-49ed-9e19-532d4c759353",
-      "name": "Radio FMKosmos",
-      "stream_url": "https://sonic-us.arkeo.cl/8142/stream",
-      "logo_url": "https://ui-avatars.com/api/?name=Radio+FMKosmos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "id": "884c1bca-301c-4da2-a220-de8c2dd6b519",
+      "name": "Radio FM Siempre 94.3",
+      "stream_url": "https://sonic.portalfoxmix.club/8074/stream",
+      "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5684,11 +4708,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Fmusic&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5699,11 +4719,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Fusi%C3%B3n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -5747,11 +4763,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Genesis&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5762,11 +4774,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Genial+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5813,11 +4821,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Hualp%C3%A9n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5850,11 +4854,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Ilusi%C3%B3n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5865,24 +4865,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "c172caf0-b02d-4126-9c8a-f240056b13f5",
-      "name": "Radio Imagina",
-      "stream_url": "http://23243.live.streamtheworld.com:3690/IMAGINA_SC",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "classic hits"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5915,11 +4898,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+InfoArica+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -5941,26 +4920,18 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+integrate+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "c20e8a6d-7aa7-4296-bbd4-2174158c8962",
       "name": "Radio Interactiva",
-      "stream_url": "http://streaming.comunicacioneschile.net:9324/stream/1/",
+      "stream_url": "https://streaming.comunicacioneschile.net:9324/stream/1/",
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Interactiva&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -5984,11 +4955,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fus9.maindigitalstream.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6050,11 +5017,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6065,11 +5028,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Juan+Pablo+II&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6095,18 +5054,14 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Kayros&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "552a0e18-6411-4564-a7e2-adc3e8a4b474",
       "name": "Radio La Calera 105.5",
-      "stream_url": "http://archi-us.digitalproserver.com/la-calera.aac",
+      "stream_url": "https://archi-us.digitalproserver.com/la-calera.aac",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -6197,17 +5152,24 @@
       "enabled": true
     },
     {
+      "id": "ce78bb61-1ff7-4450-bd9d-6f616ca7aba9",
+      "name": "Radio La Señal",
+      "stream_url": "https://sonic01.zglobalhost.com/8040/stream",
+      "logo_url": "https://ui-avatars.com/api/?name=Radio+La+Se%C3%B1al&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+      "country": "CL",
+      "genre": "otros",
+      "tags": [],
+      "codec": "AAC+",
+      "enabled": true
+    },
+    {
       "id": "f50ed166-629b-4a82-a3ba-eee11f10d692",
       "name": "Radio La Super Estación",
       "stream_url": "https://sp.totalstreaming.net/8002/stream",
       "logo_url": "https://ui-avatars.com/api/?name=Radio+La+Super+Estaci%C3%B3n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6229,11 +5191,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+La+Torre+Iquique&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6277,11 +5235,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Lanco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6324,21 +5278,6 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "85992930-e143-408c-8d8f-1b58c304aa45",
-      "name": "Radio Libra",
-      "stream_url": "http://sonando.us.digitalproserver.com/libra.aac",
-      "logo_url": "https://static.wixstatic.com/media/3c8e3d_dd0e5cb9bf7b46bbab4d74789d45be31%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/3c8e3d_dd0e5cb9bf7b46bbab4d74789d45be31%7emv2.png",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
       "codec": "MP3",
       "enabled": true
@@ -6361,11 +5300,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Loncoche&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6376,11 +5311,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6391,11 +5322,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6406,11 +5333,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Luna&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6421,11 +5344,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Machali&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6447,11 +5366,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Makarena&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6462,11 +5377,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6477,11 +5388,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Mamalluca+-+OnLine&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6511,11 +5418,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Manquehua+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6533,13 +5436,12 @@
     {
       "id": "b3cdcaaa-6e3f-4bef-8799-9eadeb4fd945",
       "name": "Radio Marcela",
-      "stream_url": "http://archi-us.digitalproserver.com/marcelafm.aac",
+      "stream_url": "https://archi-us.digitalproserver.com/marcelafm.aac",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
       "tags": [
         "adulto joven",
-        "música",
         "noticias",
         "vallenar"
       ],
@@ -6553,26 +5455,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Margarita+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "1c8fa9cd-5a8d-11e9-a622-52543be04c81",
-      "name": "RADIO MARIA CHILE",
-      "stream_url": "http://dreamsiteradiocp.com:8066/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "catholic",
-        "religion",
-        "talk"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6584,7 +5467,6 @@
       "country": "CL",
       "genre": "80s",
       "tags": [
-        "80's",
         "80s"
       ],
       "codec": "AAC",
@@ -6619,11 +5501,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Melod%C3%ADa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6634,11 +5512,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Mi+Rodeo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6649,11 +5523,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Mia+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6664,23 +5534,8 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Millaray+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "a2b0957d-5a02-4551-a3bf-7268c113e5b0",
-      "name": "Radio Millenium",
-      "stream_url": "http://5.9.65.9:8030/stream.aac",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
-      "codec": "AAC",
+      "codec": "MP3",
       "enabled": true
     },
     {
@@ -6690,11 +5545,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Miramar+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -6716,11 +5567,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Monos+con+Navaja&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6749,7 +5596,7 @@
     {
       "id": "6d46dbd7-4f42-4d8b-a039-2d00d52babd7",
       "name": "Radio Municipal Iquique 93.3 FM",
-      "stream_url": "http://audio.streaminghd.cl:9202/;",
+      "stream_url": "https://audio.streaminghd.cl:9202/;",
       "logo_url": "https://radiomunicipal.cl/wp-content/uploads/2022/06/logo-comprimido.png",
       "country": "CL",
       "genre": "otros",
@@ -6757,8 +5604,7 @@
         "entretenimiento",
         "information",
         "local government",
-        "local radio",
-        "music"
+        "local radio"
       ],
       "codec": "MP3",
       "enabled": true
@@ -6770,18 +5616,14 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Nahuelbuta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
     {
       "id": "2819ded1-bb9c-4c75-a5a5-2ae200053151",
       "name": "Radio Nativa FM",
-      "stream_url": "http://stm3.srvif.com:8090/;",
+      "stream_url": "https://stm3.srvif.com:8090/;",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -6824,23 +5666,8 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "0bfa0f36-a73f-495c-8ea1-91778777f20b",
-      "name": "Radio Nervios",
-      "stream_url": "https://cast6.asurahosting.com/proxy/happype1/stream",
-      "logo_url": "https://radionervios.cl/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-11-at-14.29.42-768x369.png",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
-      "codec": "MP3",
+      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -6850,33 +5677,15 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Nexo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "bc81deda-eebf-11e9-a96c-52543be04c81",
-      "name": "Radio Nuble 89.7 fm",
-      "stream_url": "http://streaming.comunicacioneschile.net:9358/;",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "pop",
-        "talk"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "354da393-0091-493d-b532-ccd37d1f9865",
       "name": "Radio Nuestra 98.7",
-      "stream_url": "http://audio.streaminghd.cl:9016/stream",
-      "logo_url": "http://radionuestra.cl/sitio/wp-content/uploads/2024/02/nuestra-transformed-480x146.png",
+      "stream_url": "https://audio.streaminghd.cl:9016/stream",
+      "logo_url": "https://radionuestra.cl/sitio/wp-content/uploads/2024/02/nuestra-transformed-480x146.png",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -6890,11 +5699,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Nueva+Coya&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6905,11 +5710,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Nueva+Era&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -6920,23 +5721,8 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Nueva+Estacion&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "286721e4-e2e0-4bdb-b642-2516982c1e49",
-      "name": "Radio Nuevo Mundo",
-      "stream_url": "http://190.82.105.90:8012/;",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
-      "codec": "MP3",
+      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -6961,11 +5747,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Ocean%C3%ADa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -6987,11 +5769,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Oleajes&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -7002,11 +5780,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsrv6.sonicpanel.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7017,11 +5791,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsrv6.sonicpanel.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7032,11 +5802,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Oriente+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7047,11 +5813,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Original&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -7073,11 +5835,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Orolonco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7125,18 +5883,14 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.tvstream.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
     {
       "id": "b480269f-eab3-493c-b55c-d4a92bb8bb23",
       "name": "Radio Paula",
-      "stream_url": "http://unlimited3-cl.dps.live/radiopaula/gotardis/audio/now/livestream1.m3u8",
+      "stream_url": "https://unlimited3-cl.dps.live/radiopaula/gotardis/audio/now/livestream1.m3u8",
       "logo_url": "",
       "country": "CL",
       "genre": "pop",
@@ -7175,11 +5929,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Peregrina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7245,11 +5995,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Placer&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7278,7 +6024,7 @@
     {
       "id": "a27846a1-5136-465b-8217-546e5ae38718",
       "name": "Radio Portales 1180 AM",
-      "stream_url": "http://audio3.tustreaming.cl:7350/stream",
+      "stream_url": "https://audio3.tustreaming.cl:7350/stream",
       "logo_url": "https://static.mytuner.mobi/media/tvos_radios/263/radio-portales.59a5a520.png",
       "country": "CL",
       "genre": "otros",
@@ -7299,11 +6045,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Presencia+del+Altisimo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7314,11 +6056,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Presidente+Ibanez&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7395,11 +6133,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Punto+Stereo+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7410,11 +6144,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+PuntoFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -7454,31 +6184,13 @@
       "enabled": true
     },
     {
-      "id": "2e526404-86fd-4044-9a4d-65045f86c5e6",
-      "name": "Radio Recuerdos",
-      "stream_url": "http://sonando.us.digitalproserver.com/radiorecuerdos.mp3",
-      "logo_url": "https://www.radiorecuerdos.cl/wp-content/uploads/2021/08/cropped-Caratula-Player-180x180.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "pop music",
-        "recuerdos"
-      ],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
       "id": "089614c9-0991-4a4c-a1e1-8524e60b46bf",
       "name": "Radio Red Géminis",
       "stream_url": "https://audio.streaminghd.cl:2000/stream/redgeminis/stream.mp3",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudio.streaminghd.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7489,25 +6201,8 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "4db9b30e-29f0-40a6-972b-8cd1d6bca125",
-      "name": "Radio Refugio Limache",
-      "stream_url": "http://procyon.shoutca.st:8114/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "international"
-      ],
-      "codec": "MP3",
       "enabled": true
     },
     {
@@ -7517,11 +6212,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Rehobot&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -7547,11 +6238,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Rey+David&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7562,11 +6249,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7588,11 +6271,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Rockola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7603,23 +6282,8 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Rosa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "e43e58ff-3559-496e-a91c-20b4eb8a6857",
-      "name": "Radio RTL",
-      "stream_url": "http://radio.mediadev.cl:8090/rtl_curico",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
       "tags": [],
-      "codec": "AAC+",
+      "codec": "MP3",
       "enabled": true
     },
     {
@@ -7662,11 +6326,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Sabor+Tropical&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7701,11 +6361,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7716,11 +6372,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+San+Francisco+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7755,11 +6407,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Santa+Cruz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -7794,11 +6442,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Serena&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7809,11 +6453,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -7829,31 +6469,13 @@
       "enabled": true
     },
     {
-      "id": "d7eba684-09c3-4503-9824-0b16d0cc9feb",
-      "name": "Radio Sol FM 97.7",
-      "stream_url": "http://us9.maindigitalstream.com:7389/stream/;",
-      "logo_url": "http://us9.maindigitalstream.com:7389/stream/;",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "adult contemporary",
-        "soft adult contemporary"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "6a997ee1-324d-415e-9770-be268c9e1240",
       "name": "Radio Solo Para Ti",
       "stream_url": "https://stream.zeno.fm/cfuz60ydyxhvv",
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Solo+Para+Ti&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7864,11 +6486,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Sunset&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7879,11 +6497,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Superandina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7929,11 +6543,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Talcahuano&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7944,11 +6554,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -7982,9 +6588,9 @@
       "stream_url": "https://stream-158.zeno.fm/29pmsm3w968uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyOXBtc20zdzk2OHV2IiwiaG9zdCI6InN0cmVhbS0xNTguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InZNZ2tBZHJMU1ltdXEwSE5Xc2ZqS1EiLCJpYXQiOjE3MTYzOTM5MTIsImV4cCI6MTcxNjM5Mzk3Mn0.2hesTrBIpJxdZfufoJ",
       "logo_url": "",
       "country": "CL",
-      "genre": "otros",
+      "genre": "90s",
       "tags": [
-        "90's"
+        "90s"
       ],
       "codec": "MP3",
       "enabled": true
@@ -8007,11 +6613,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8029,39 +6631,13 @@
       "enabled": true
     },
     {
-      "id": "b4ef71ed-f45b-4ac7-94d1-14f23cebd0b9",
-      "name": "Radio Tornagaleones",
-      "stream_url": "http://tornagaleones.ddns.net:9000/stream",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "AAC+",
-      "enabled": true
-    },
-    {
-      "id": "1d7ffdc8-ad09-41b0-894d-e05752bea1e9",
-      "name": "Radio Tornagaleones 105.3",
-      "stream_url": "http://tornagaleones.ddns.net:9000/Flac",
-      "logo_url": "https://static.wixstatic.com/media/cfd102_33591d3d86434bf0802f66ac6c9e34ae~mv2.jpg/v1/crop/x_0,y_7,w_678,h_801/fill/w_329,h_389,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cfd102_33591d3d86434bf0802f66ac6c9e34ae~mv2.jpg",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "OGG",
-      "enabled": true
-    },
-    {
       "id": "8693dc1d-f7d2-4c19-911c-6849aaae6d2c",
       "name": "Radio Trasandina",
       "stream_url": "https://icecast.centaury.cl:7610/radio.mp3",
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Trasandina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -8083,11 +6659,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8098,11 +6670,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Tropical+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8140,11 +6708,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+TVN2C&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8193,39 +6757,13 @@
       "enabled": true
     },
     {
-      "id": "78fe0e8d-2a83-4481-9f0d-9f7b244666fe",
-      "name": "Radio Universidad de Chile",
-      "stream_url": "http://streamuchile.teslati.com/liveruch",
-      "logo_url": "https://radio.uchile.cl/wp-content/themes/duch-2026/assets/i/favicon-160px.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "df87e88c-c3b4-11e9-8502-52543be04c81",
-      "name": "Radio Universidad del Bío-Bío",
-      "stream_url": "http://146.83.195.22:8000/stream.ogg",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "f3bb885b-6596-483d-aa8f-008cc6fa310a",
       "name": "Radio Unión Tocopilla",
       "stream_url": "https://sonic.streamingchilenos.com/8034/stream",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8236,11 +6774,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Uno+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8279,35 +6813,6 @@
       "enabled": true
     },
     {
-      "id": "239bfb31-0927-440d-8c24-d3d5b0720c1a",
-      "name": "Radio UTalca Clásica",
-      "stream_url": "http://iradio.utalca.cl:8000/fm",
-      "logo_url": "https://i.ytimg.com/vi/AOuSOSmVSXA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDzLRcQFE4vjdjs6OB_31YC5DruiQ",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "classical",
-        "classical music"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "5da11d24-6b35-442f-8936-fde46e237398",
-      "name": "Radio UTalca Folclore",
-      "stream_url": "http://iradio.utalca.cl:8000/am",
-      "logo_url": "https://i.ytimg.com/vi/AOuSOSmVSXA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDzLRcQFE4vjdjs6OB_31YC5DruiQ",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "folclor",
-        "folklore",
-        "radio universitaria"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "ee36d0d3-2e96-4e2f-97da-f8206df341e6",
       "name": "RADIO UVM",
       "stream_url": "https://streaming1.tecnoera.com:8020/;stream.mp3?_=1",
@@ -8321,7 +6826,7 @@
     {
       "id": "3aff5053-3dd5-4fa4-a982-98277009c43c",
       "name": "Radio Valentin Letelier",
-      "stream_url": "http://streaming.prositel.cl:8068/stream",
+      "stream_url": "https://streaming.prositel.cl:8068/stream",
       "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6pfmq6bxHR4imu8YLDGhnsz1vhq2SFy-FWg&s",
       "country": "CL",
       "genre": "otros",
@@ -8340,11 +6845,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Ventisqueros&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -8355,11 +6856,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Victor&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8370,11 +6867,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8385,11 +6878,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radio+Vida+Curico&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -8435,11 +6924,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic-cl.arkeo.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -8460,40 +6945,42 @@
       "enabled": true
     },
     {
-      "id": "e4fadc54-e9b6-4359-b118-86c2d8e8a8a9",
-      "name": "Radio Z",
-      "stream_url": "http://panelradio.stream:8560/mp3_live",
-      "logo_url": "https://www.radiozlaja.cl/img/favicon.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "dff6eab7-9a94-4da0-92c7-415482945a46",
       "name": "Radio1061",
       "stream_url": "https://stream.zeno.fm/9zv8b1fvs4zuv",
       "logo_url": "https://ui-avatars.com/api/?name=Radio1061&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
+      "tags": [],
+      "codec": "MP3",
+      "enabled": true
+    },
+    {
+      "id": "960abd4a-0601-11e8-ae97-52543be04c81",
+      "name": "Radioactiva",
+      "stream_url": "https://27583.live.streamtheworld.com/ACTIVA_SC",
+      "logo_url": "https://radioactiva.cl/favicon.ico",
+      "country": "CL",
+      "genre": "otros",
       "tags": [
-        "chile",
-        "cl",
-        "south-america"
+        "comedy",
+        "talk"
       ],
       "codec": "MP3",
       "enabled": true
     },
     {
-      "id": "5c2a107b-84eb-4385-856f-f3d578444c2c",
-      "name": "Radio80 Club",
-      "stream_url": "http://stream.radioclub80.cl:8010/",
+      "id": "964d9747-0601-11e8-ae97-52543be04c81",
+      "name": "Radioactiva 92.5 FM",
+      "stream_url": "https://26563.live.streamtheworld.com/ACTIVAAAC_SC",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
+      "tags": [
+        "comedy",
+        "talk"
+      ],
+      "codec": "AAC+",
       "enabled": true
     },
     {
@@ -8503,26 +6990,8 @@
       "logo_url": "https://ui-avatars.com/api/?name=Radiobacanpro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "16ceadbc-d768-4a43-ad09-f7be37686496",
-      "name": "radioclub80 rock",
-      "stream_url": "http://stream.radioclub80.cl:9040/live.flac",
-      "logo_url": "null",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "classic rock best.",
-        "musik"
-      ],
-      "codec": "OGG",
       "enabled": true
     },
     {
@@ -8570,7 +7039,6 @@
       "genre": "indie",
       "tags": [
         "ambient",
-        "chile",
         "eclectic",
         "eclectic programming",
         "experimental",
@@ -8617,11 +7085,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=RaX-Dio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8638,7 +7102,6 @@
         "house",
         "local news",
         "local weather",
-        "music",
         "news",
         "news talk",
         "pop",
@@ -8657,11 +7120,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Rdmusic+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8681,17 +7140,6 @@
       "name": "Región Circular",
       "stream_url": "https://sonic.portalfoxmix.club/8160/stream",
       "logo_url": "https://www.regioncircular.cl/wp-content/uploads/2026/07/logocut.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
-      "id": "15a1859f-915d-4cd5-b86b-207a8d021e99",
-      "name": "RegiónXV",
-      "stream_url": "http://149.56.241.149:8134/;",
-      "logo_url": "",
       "country": "CL",
       "genre": "otros",
       "tags": [],
@@ -8738,11 +7186,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.cc&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8786,19 +7230,6 @@
       "enabled": true
     },
     {
-      "id": "6b575a10-ed34-4099-b22e-27c38fc845b8",
-      "name": "Rock & Pop m",
-      "stream_url": "http://23243.live.streamtheworld.com:3690/ROCK_AND_POP_SC",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "pop",
-      "tags": [
-        "pop"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "df1f43d4-86c2-4ae0-953b-4545a41322ef",
       "name": "Rock En Español Chile",
       "stream_url": "https://stream-286.surfernetwork.com/aaxwtg4w6x1uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhYXh3dGc0dzZ4MXV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlU1X1NIWVM1UTMyQ1BMMnV5SS13ekEiLCJpYXQiOjE3OTYxNjg2MzcsImV4cCI6MTc5NjE2ODY5N30.0raHWYssaL6NaAmXr0tQ8O_su1HvClNFIoLeRrxiVwU",
@@ -8816,11 +7247,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Rock+The+Bones+Radio+-+Extreme+Edition&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -8873,11 +7300,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Rockola+Radio+Chile&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -8960,11 +7383,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Ser+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -9030,11 +7449,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Sonido+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9045,11 +7460,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9080,11 +7491,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.tvstream.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9106,11 +7513,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Stingray+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9121,11 +7524,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Studio+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9203,11 +7602,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.tvstream.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC+",
       "enabled": true
     },
@@ -9229,11 +7624,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Sur+FM+Fresia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9246,7 +7637,6 @@
       "genre": "otros",
       "tags": [
         "generalista",
-        "música",
         "noticias"
       ],
       "codec": "MP3",
@@ -9274,11 +7664,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Teleangol+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     },
@@ -9289,11 +7675,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.tvstream.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9371,23 +7753,9 @@
       "enabled": true
     },
     {
-      "id": "962ac90b-0601-11e8-ae97-52543be04c81",
-      "name": "Universidad Católica de Valparaíso",
-      "stream_url": "http://sonando.us.digitalproserver.com/ucvradio",
-      "logo_url": "https://ucvtv.cl/apple-touch-icon-120x120.png",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "news",
-        "university radio"
-      ],
-      "codec": "MP3",
-      "enabled": true
-    },
-    {
       "id": "d2b617f7-83ce-4d02-97bf-fb7084f1c10a",
       "name": "Universo FM",
-      "stream_url": "http://unlimited3-cl.dps.live/universo/mp3/icecast.audio",
+      "stream_url": "https://unlimited3-cl.dps.live/universo/mp3/icecast.audio",
       "logo_url": "",
       "country": "CL",
       "genre": "otros",
@@ -9402,11 +7770,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=VAH+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9444,11 +7808,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9481,11 +7841,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=Virtual&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9501,35 +7857,13 @@
       "enabled": true
     },
     {
-      "id": "8b799581-47e1-4cbf-ae62-b34313c53cac",
-      "name": "VocaloPlus! Vocaloid & More",
-      "stream_url": "http://play.isla.ovh/vocaloplus.opus",
-      "logo_url": "",
-      "country": "CL",
-      "genre": "otros",
-      "tags": [
-        "anime",
-        "anime radio",
-        "japanese anime soundtracks game jpop vgm ost",
-        "jpop",
-        "music",
-        "vocaloid"
-      ],
-      "codec": "OGG",
-      "enabled": true
-    },
-    {
       "id": "3db31954-ba74-483a-8802-fcc9d2535427",
       "name": "web Hanga Roa",
       "stream_url": "https://stream1.svrdedicado.org/8320/stream",
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream1.svrdedicado.org&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9540,11 +7874,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.mallocohosting.cl&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9566,11 +7896,7 @@
       "logo_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.portalfoxmix.club&size=128",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "MP3",
       "enabled": true
     },
@@ -9581,11 +7907,7 @@
       "logo_url": "https://ui-avatars.com/api/?name=ZONA+PLAY+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
       "country": "CL",
       "genre": "otros",
-      "tags": [
-        "chile",
-        "cl",
-        "south-america"
-      ],
+      "tags": [],
       "codec": "AAC",
       "enabled": true
     }
